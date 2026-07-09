@@ -1,0 +1,25 @@
+/* Configuration personnalisée pour le moteur Tailwind */
+@layer base {
+    :root {
+        --dark-bg: #030712;
+        --neon-cyan: #00f2fe;
+        --neon-purple: #4facfe;
+    }
+}
+
+/* Grille numérique d'arrière-plan */
+.bg-grid-pattern {
+    background-size: 40px 40px;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
+
+/* Animations Fluides Personnalisées */
+@keyframes pulseSlow {
+    0%, 100% { opacity: 0.8; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(1.05); }
+}
+
+.animate-pulse-slow {
+    animation: pulseSlow 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

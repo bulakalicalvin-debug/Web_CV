@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Premium // Néo-Futuriste</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="min-h-screen bg-[#030712] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black overflow-x-hidden relative">
+
+    <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-gradient-to-br from-cyan-500/10 to-transparent rounded-full blur-[120px] pointer-events-none animate-pulse-slow"></div>
+    <div class="absolute bottom-[20%] right-[-10%] w-[60vw] h-[60vw] bg-gradient-to-tl from-purple-500/10 to-transparent rounded-full blur-[140px] pointer-events-none animate-pulse-slow"></div>
+
+    <nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[92%] max-w-7xl h-16 z-50 rounded-2xl border border-white/10 bg-slate-950/40 backdrop-blur-md flex items-center justify-between px-6 md:px-10 transition-all duration-300">
+        <div class="text-xl font-bold tracking-wider bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
+            C.B <span class="text-xs font-mono text-cyan-400/60">[DEV]</span>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+            <a href="../page_d'acceuille/index.html" class="hover:text-cyan-400 transition-colors">Aceuille</a>
+            <a href="#about" class="hover:text-cyan-400 transition-colors">À Propos</a>
+            <a href="#skills" class="hover:text-cyan-400 transition-colors">Compétences</a>
+            <a href="#projects" class="hover:text-purple-400 transition-colors">Projets</a>
+            <a href="#formation">formations faitent</a>
+            <a href="#contact" class="px-4 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-500/50 hover:bg-cyan-500/10 text-cyan-400 transition-all duration-300">Contact</a>
+        </div>
+
+        <button id="menu-toggle" class="md:hidden text-slate-300 hover:text-cyan-400 transition-colors">
+            <i data-lucide="menu" id="menu-icon"></i>
+        </button>
+    </nav>
+
+    <div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-[#030712]/95 backdrop-blur-lg flex flex-col items-center justify-center gap-8 text-xl font-semibold md:hidden">
+        <a href="#about" class="mobile-link hover:text-cyan-400">À Propos</a>
+        <a href="#skills" class="mobile-link hover:text-cyan-400">Compétences</a>
+        <a href="#projects" class="mobile-link hover:text-purple-400">Projets</a>
+        <a href="#contact" class="mobile-link px-6 py-2 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">Contact</a>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 space-y-32">
+        
+        <section class="min-h-[75vh] flex flex-col justify-center items-start relative">
+            <div class="space-y-4 max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-mono tracking-widest uppercase">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                    Disponible pour de nouveaux défis
+                </div>
+                
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-none">
+                    Innover l'avenir via le <br />
+                    <span class="bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 bg-clip-text text-transparent">
+                        Design & le Code
+                    </span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-slate-400 max-w-xl font-light">
+                    Architecte d'applications web et mobiles haut de gamme. Spécialisé dans la création d'interfaces épurées, de vifs écosystèmes interactifs et de designs néo-futuristes.
+                </p>
+
+                <div class="flex flex-wrap gap-2 pt-2">
+                    <span class="px-3 py-1 text-xs font-mono bg-white/5 border border-white/10 rounded-md text-slate-300 hover:border-purple-500/40 transition-colors duration-300">#React</span>
+                    <span class="px-3 py-1 text-xs font-mono bg-white/5 border border-white/10 rounded-md text-slate-300 hover:border-purple-500/40 transition-colors duration-300">#Node.js</span>
+                    <span class="px-3 py-1 text-xs font-mono bg-white/5 border border-white/10 rounded-md text-slate-300 hover:border-purple-500/40 transition-colors duration-300">#TailwindCSS</span>
+                    <span class="px-3 py-1 text-xs font-mono bg-white/5 border border-white/10 rounded-md text-slate-300 hover:border-purple-500/40 transition-colors duration-300">#UI_UX_Premium</span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-6 w-full sm:w-auto">
+                    <a href="#contact" class="flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 font-medium text-slate-950 shadow-[0_0_20px_rgba(6,182,212,0.4)] hover:shadow-[0_0_30px_rgba(6,182,212,0.6)] transition-all duration-300 transform hover:-translate-y-0.5">
+                        Me Contacter <i data-lucide="send" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#cv" class="flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 font-medium text-slate-200 transition-all duration-300 transform hover:-translate-y-0.5">
+                        Télécharger CV <i data-lucide="download" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="scroll-mt-24">
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-wider mb-12 flex items-center gap-3">
+                <span class="text-cyan-400 font-mono text-xl">01.//</span> À PROPOS
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="md:col-span-2 p-6 rounded-2xl border border-white/10 bg-white/[0.02] backdrop-blur-md flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-semibold text-cyan-400">Mon Approche</h3>
+                        <p class="text-slate-400 leading-relaxed font-light">
+                            Passionné par l'intersection de la logique pure et de l'esthétique visuelle, je conçois des systèmes numériques fluides, scalables et centrés sur l'expérience utilisateur. Chaque ligne de code et chaque pixel balancé visent l'excellence.
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-white/5 mt-6 grid grid-cols-2 gap-4 text-center">
+                        <div class="p-4 rounded-xl bg-white/[0.01] border border-white/5">
+                            <div class="text-2xl font-bold text-white">100%</div>
+                            <div class="text-xs text-slate-500 font-mono uppercase tracking-widest">Sur Mesure</div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-white/[0.01] border border-white/5">
+                            <div class="text-2xl font-bold text-purple-400">Pixel-Perfect</div>
+                            <div class="text-xs text-slate-500 font-mono uppercase tracking-widest">Précision</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 rounded-2xl border border-white/10 bg-gradient-to-br from-purple-900/20 to-transparent backdrop-blur-md flex flex-col justify-center items-center text-center group hover:border-purple-500/30 transition-all duration-500">
+                    <div class="w-16 h-16 rounded-full bg-purple-500/10 border border-purple-500/30 flex items-center justify-center mb-4 text-purple-400 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="cpu" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Vision Technologique</h3>
+                    <p class="text-sm text-slate-400 font-light">
+                        Intégration d'architectures modernes, optimisation des performances et UI futuristes haut de gamme.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="scroll-mt-24">
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-wider mb-12 flex items-center gap-3">
+                <span class="text-cyan-400 font-mono text-xl">02.//</span> COMPÉTENCES
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl border border-white/10 bg-white/[0.02] backdrop-blur-md group hover:border-cyan-500/30 hover:bg-white/[0.04] transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="p-3 rounded-xl bg-white/5 border border-white/10 group-hover:bg-cyan-500/10 transition-colors text-cyan-400">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <span class="text-sm font-mono text-slate-500">95%</span>
+                    </div>
+                    <h3 class="text-lg font-medium text-slate-200">React / Next.js</h3>
+                    <div class="w-full h-1 bg-white/5 rounded-full mt-4 overflow-hidden">
+                        <div class="h-full bg-gradient-to-r from-cyan-500 to-purple-500 rounded-full" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="p-6 rounded-2xl border border-white/10 bg-white/[0.02] backdrop-blur-md group hover:border-cyan-500/30 hover:bg-white/[0.04] transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="p-3 rounded-xl bg-white/5 border border-white/10 group-hover:bg-cyan-500/10 transition-colors text-purple-400">
+                            <i data-lucide="layers"></i>
+                        </div>
+                        <span class="text-sm font-mono text-slate-500">90%</span>
+                    </div>
+                    <h3 class="text-lg font-medium text-slate-200">Tailwind CSS</h3>
+                    <div class="w-full h-1 bg-white/5 rounded-full mt-4 overflow-hidden">
+                        <div class="h-full bg-gradient-to-r from-cyan-500 to-purple-500 rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="p-6 rounded-2xl border border-white/10 bg-white/[0.02] backdrop-blur-md group hover:border-cyan-500/30 hover:bg-white/[0.04] transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="p-3 rounded-xl bg-white/5 border border-white/10 group-hover:bg-cyan-500/10 transition-colors text-emerald-400">
+                            <i data-lucide="terminal"></i>
+                        </div>
+                        <span class="text-sm font-mono text-slate-500">85%</span>
+                    </div>
+                    <h3 class="text-lg font-medium text-slate-200">Node.js & Python</h3>
+                    <div class="w-full h-1 bg-white/5 rounded-full mt-4 overflow-hidden">
+                        <div class="h-full bg-gradient-to-r from-cyan-500 to-purple-500 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="p-6 rounded-2xl border border-white/10 bg-white/[0.02] backdrop-blur-md group hover:border-cyan-500/30 hover:bg-white/[0.04] transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="p-3 rounded-xl bg-white/5 border border-white/10 group-hover:bg-cyan-500/10 transition-colors text-pink-400">
+                            <i data-lucide="palette"></i>
+                        </div>
+                        <span class="text-sm font-mono text-slate-500">80%</span>
+                    </div>
+                    <h3 class="text-lg font-medium text-slate-200">UI/UX Design</h3>
+                    <div class="w-full h-1 bg-white/5 rounded-full mt-4 overflow-hidden">
+                        <div class="h-full bg-gradient-to-r from-cyan-500 to-purple-500 rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="scroll-mt-24">
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-wider mb-12 flex items-center gap-3">
+                <span class="text-cyan-400 font-mono text-xl">03.//</span> PROJETS RÉCENTS
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="group relative rounded-2xl border border-white/10 bg-white/[0.01] overflow-hidden hover:border-white/20 transition-all duration-300 flex flex-col justify-between h-full">
+                    <div class="h-48 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border-b border-white/10 p-6 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+                        <div class="text-4xl font-black tracking-tighter text-white/5 font-mono select-none uppercase absolute -bottom-4 -right-4">AETHERA</div>
+                        <div class="text-sm font-mono text-cyan-400/80 px-4 py-2 rounded-xl bg-white/5 border border-white/10">Web App / Cloud</div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold group-hover:text-cyan-400 transition-colors flex items-center justify-between">
+                                Aethera Platform
+                                <a href="#" class="text-slate-400 hover:text-white transition-colors"><i data-lucide="external-link" class="w-4 h-4"></i></a>
+                            </h3>
+                            <p class="text-sm text-slate-400 font-light mt-2 leading-relaxed">
+                                Plateforme cloud humanitaire dotée d'une interface de gestion en glassmorphism et d'un système d'authentification épuré.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-2 py-0.5 text-xs font-mono bg-purple-500/10 border border-purple-500/20 text-purple-400 rounded">React</span>
+                            <span class="px-2 py-0.5 text-xs font-mono bg-purple-500/10 border border-purple-500/20 text-purple-400 rounded">Tailwind</span>
+                            <span class="px-2 py-0.5 text-xs font-mono bg-purple-500/10 border border-purple-500/20 text-purple-400 rounded">Supabase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl border border-white/10 bg-white/[0.01] overflow-hidden hover:border-white/20 transition-all duration-300 flex flex-col justify-between h-full">
+                    <div class="h-48 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border-b border-white/10 p-6 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+                        <div class="text-4xl font-black tracking-tighter text-white/5 font-mono select-none uppercase absolute -bottom-4 -right-4">PRIVILEGE</div>
+                        <div class="text-sm font-mono text-cyan-400/80 px-4 py-2 rounded-xl bg-white/5 border border-white/10">Mobile PWA</div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold group-hover:text-cyan-400 transition-colors flex items-center justify-between">
+                                Privilege App
+                                <a href="#" class="text-slate-400 hover:text-white transition-colors"><i data-lucide="external-link" class="w-4 h-4"></i></a>
+                            </h3>
+                            <p class="text-sm text-slate-400 font-light mt-2 leading-relaxed">
+                                Application de réseau social VIP taillée pour l'élite athlétique, offrant des performances fluides et une intégration de paiements sécurisés.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-2 py-0.5 text-xs font-mono bg-purple-500/10 border border-purple-500/20 text-purple-400 rounded">HTML/JS</span>
+                            <span class="px-2 py-0.5 text-xs font-mono bg-purple-500/10 border border-purple-500/20 text-purple-400 rounded">Tailwind</span>
+                            <span class="px-2 py-0.5 text-xs font-mono bg-purple-500/10 border border-purple-500/20 text-purple-400 rounded">PWA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="scroll-mt-24 pb-20">
+            <div class="max-w-4xl mx-auto rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.03] to-transparent p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div class="space-y-6">
+                        <h2 class="text-2xl sm:text-3xl font-bold tracking-wider flex items-center gap-3">
+                            <span class="text-cyan-400 font-mono text-xl">04.//</span> INITIALISER LE SIGNAL
+                        </h2>
+                        <p class="text-slate-400 text-sm font-light leading-relaxed">
+                            Une idée d'architecture front-end futuriste ou un projet d'envergure ? Laisse un message pour ouvrir un canal de communication sécurisé.
+                        </p>
+                        <div class="flex gap-4 pt-4">
+                            <a href="#" class="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-500/50 text-slate-400 hover:text-cyan-400 transition-all"><i data-lucide="github"></i></a>
+                            <a href="#" class="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-purple-500/50 text-slate-400 hover:text-purple-400 transition-all"><i data-lucide="linkedin"></i></a>
+                        </div>
+                    </div>
+
+                    <form onsubmit="event.preventDefault();" class="space-y-4">
+                        <div>
+                            <input type="text" placeholder="Votre nom" class="w-full bg-slate-950/50 border border-white/10 rounded-xl px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-cyan-500/60 transition-colors">
+                        </div>
+                        <div>
+                            <input type="email" placeholder="Votre e-mail" class="w-full bg-slate-950/50 border border-white/10 rounded-xl px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-cyan-500/60 transition-colors">
+                        </div>
+                        <div>
+                            <textarea rows="4" placeholder="Détails du projet..." class="w-full bg-slate-950/50 border border-white/10 rounded-xl px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-cyan-500/60 transition-colors resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-xl bg-white text-slate-950 font-medium hover:bg-cyan-400 hover:shadow-[0_0_20px_rgba(34,211,238,0.4)] transition-all duration-300">
+                            Transmettre le signal
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-white/5 py-8 text-center text-xs font-mono text-slate-600">
+        &copy; 2026 — Terminal Numérique Privé. Tous droits réservés.
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
